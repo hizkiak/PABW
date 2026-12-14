@@ -27,7 +27,7 @@ export default function Navbar() {
               Blog
               <span className="text-primary-600 dark:text-primary-500">
                 {" "}
-                Laravel
+                NestJs
               </span>
             </span>
           </Link>

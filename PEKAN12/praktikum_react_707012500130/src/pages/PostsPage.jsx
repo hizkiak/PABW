@@ -42,7 +42,7 @@ export default function PostsPage() {
           </h2>
           <p className="font-light text-gray-500 sm:text-xl dark:text-gray-400">
             Jelajahi artikel dan tutorial terbaru yang dikelola secara langsung
-            melalui REST API Laravel dan antarmuka modern ReactJS.
+            melalui REST API NestJs dan antarmuka modern ReactJS.
           </p>
           {token && (
             <div className="mt-6 flex justify-center">
